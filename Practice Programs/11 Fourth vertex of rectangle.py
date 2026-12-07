@@ -1,6 +1,6 @@
-'''Probem Statement: 3 vertices of the rectangle are given (x1,y1), (x2,y2), (x3,y3).
+'''Problem Statement: 3 vertices of the rectangle are given (x1,y1), (x2,y2), (x3,y3).
    Assume the first point is the common vertex of the two sides.
-   Find the fourth vertex.'''
+   Find the fourth vertex.(Assume the rectangle will always axis-aligned)'''
 
 x1, y1 = map(int, input("Enter the coordinates of first point (x1,y1): ").split())
 x2, y2 = map(int, input("Enter the coordinates of second point (x2,y2): ").split())

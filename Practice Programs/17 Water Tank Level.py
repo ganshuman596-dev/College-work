@@ -1,12 +1,13 @@
-'''Problem Statement: A water tank has capacity of 1000 litre. The current water level is given in percentage.
-                      Write a python program to calculate-
-                      1)Current water level quantity in litre
-                      2)Remaining capacity in litre
-                      3)Display whether tank is
-                       -empty for 0%
-                       -low for below 20%
-                       -normal for 20% to 80%
-                       -high for above 80%'''
+'''Problem Statement: A water tank has capacity of 1000 litre. The current water level is given
+   in percentage.
+    Write a python program to calculate-
+    1)Current water level quantity in litre
+    2)Remaining capacity in litre
+    3)Display whether tank is
+    -empty for 0%j
+    -low for below 20%
+    -normal for 20% to 80%
+    -high for above 80%'''
 
 level = float(input("Enter the water level in percent: "))
 

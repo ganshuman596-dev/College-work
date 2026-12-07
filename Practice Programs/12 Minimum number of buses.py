@@ -1,6 +1,6 @@
 '''Problem Statement: A college is taking 3 groups of students for an industrial visit.
    Each bus can accomodate 40 students. 
-   Given the number of students in the groups, calculate the minmum number of busses required.'''
+   Given the number of students in the groups, calculate the minimum number of busses required.'''
 import math
 
 group1 = int(input("Enter the number of students in group 1: "))
